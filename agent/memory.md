@@ -7,7 +7,7 @@
 - `id`：UUID。唯一标识，写入后不变；引用、更新、删除都按 id 定位。
 - `content`：String。记忆正文。一条记忆只记一件事，正文是这件事的完整表述。
 - `layer`：枚举，取值 `data`、`information`、`knowledge`、`wisdom` 四档，对应 DIKW 四层。
-- `category`：String。分类标签，取值为 `data/context/` 下的领域文件夹名（如 `agent`、`infra`、`execute` 等）。
+- `category`：String。分类标签，取值由使用方约定，本规格不枚举。
 
 ## DIKW 四层
 
