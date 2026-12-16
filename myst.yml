@@ -17,6 +17,7 @@ project:
     - title: 智能体
       children:
         - file: agent/index.md
+        - file: agent/memory.md
     - title: 执行
       children:
         - file: execute/index.md

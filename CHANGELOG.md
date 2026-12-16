@@ -21,6 +21,7 @@
 
 ### 新增
 
+- `agent/memory.md`：记忆模型——`id`（UUID）、`content`（String）、`layer`（DIKW 四层枚举）、`category`（String）四个字段
 - `docs/frontmatter.md`：文档头规格——定义 `status`、`authors`、`context` 三个字段与 D1–D4 四条规则；字段定义从语言规格移入本层
 - `language/context.md`：语境规格——定义语场、语旨、语式三个组成部分，给出语用失误的三维关系与 C1–C4 四条规则
 
