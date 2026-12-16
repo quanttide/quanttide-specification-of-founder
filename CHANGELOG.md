@@ -12,7 +12,7 @@
 
 ### 变更
 
-- `agent/memory.md`：删除 `layer`、`category` 字段及其分层定义，新增 `type` 字段（枚举 `default`、`intent`、`rule`）；示例改为三种类型各一条
+- `agent/memory.md`：记忆模型只保留 `id`、`content` 两个字段，删除 `layer`、`category`、`type` 及分层定义；示例只留 id 与 content
 - `meta/index.md` 定稿为《元工程》：只留属性、模型、关系、公理、范畴、领域、范式七个词的定义，不引入、不分节、不带链接
 - `meta/rule.md`、`meta/contract.md`、`meta/criterion.md` 降级到 gallery，当标准模型；`meta/index.md` 改为指向新位置
 
@@ -22,7 +22,7 @@
 
 ### 新增
 
-- `agent/memory.md`：记忆模型——`id`（UUID）、`content`（String）、`type`（枚举 `default`、`intent`、`rule`）三个字段
+- `agent/memory.md`：记忆模型——`id`（UUID）、`content`（String）两个字段
 - `docs/frontmatter.md`：文档头规格——定义 `status`、`authors`、`context` 三个字段与 D1–D4 四条规则；字段定义从语言规格移入本层
 - `language/context.md`：语境规格——定义语场、语旨、语式三个组成部分，给出语用失误的三维关系与 C1–C4 四条规则
 
