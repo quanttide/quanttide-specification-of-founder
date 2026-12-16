@@ -12,6 +12,7 @@
 
 ### 变更
 
+- `agent/memory.md`：DIKW 四层重新定义——data 为未经解释的原始事实、information 为经过组织能回答具体问题的数据、knowledge 为归纳出的规律与方法、wisdom 为目标与情境下的行动判断，各层附核心问题；示例换为发布管理案例（同一构建贯穿四层）
 - `meta/index.md` 定稿为《元工程》：只留属性、模型、关系、公理、范畴、领域、范式七个词的定义，不引入、不分节、不带链接
 - `meta/rule.md`、`meta/contract.md`、`meta/criterion.md` 降级到 gallery，当标准模型；`meta/index.md` 改为指向新位置
 

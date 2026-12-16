@@ -11,38 +11,40 @@
 
 ## DIKW 四层
 
-- `data`：原始记录，未加工的符号与事实。
-- `information`：有语境的数据，回答「谁、什么、何时、何地」。
-- `knowledge`：经过组织的认识，回答「怎么」。
-- `wisdom`：判断与取舍，回答「为什么」与「该不该」。
+- `data`：未经解释的原始事实或观察结果。核心问题：记录到了什么？
+- `information`：经过组织、关联或处理，能够回答具体问题的数据。核心问题：发生了什么？具体情况是什么？
+- `knowledge`：从信息中归纳出的规律、关系、机制或可复用的方法。核心问题：为什么会这样？有什么规律？
+- `wisdom`：结合目标、价值与情境，判断应该采取什么行动，以及为什么这样行动。核心问题：应该怎么做？为什么？
+
+四层是认知加工的递进，不是内容分类：事实不等于信息，信息不等于知识，知识不等于智慧。层按内容的认知性质定，不按长短定；`category` 与 `layer` 是两个独立维度，同一领域可以同时存在四层记忆。
 
 ## 示例
 
 ```json
 [
   {
-    "id": "550e8400-e29b-41d4-a716-446655440001",
-    "content": "2026-12-15，用户要求 AI 未经许可不得修改 quanttide 领域仓库。",
+    "id": "a1b2c3d4-e5f6-4789-8123-456789abcdef",
+    "content": "构建 build-2026-001 的自动化测试记录中，测试用例 TC-001、TC-002 通过，TC-003 未通过。",
     "layer": "data",
-    "category": "agent"
+    "category": "software_testing"
   },
   {
-    "id": "550e8400-e29b-41d4-a716-446655440002",
-    "content": "quanttide-founder-private 是允许 AI 自由编辑的私有仓库。",
+    "id": "b2c3d4e5-f6a7-4890-9234-56789abcdef1",
+    "content": "构建 build-2026-001 共执行 12 项自动化测试，其中 9 项通过、3 项未通过，通过率为 75%。",
     "layer": "information",
-    "category": "infra"
+    "category": "software_testing"
   },
   {
-    "id": "550e8400-e29b-41d4-a716-446655440003",
-    "content": "修改领域仓库前，必须先向用户提交修改方案并获得明确许可。",
+    "id": "c3d4e5f6-a7b8-4901-a345-6789abcdef12",
+    "content": "在多个历史版本中，未经回归测试的代码变更更容易引入已有功能缺陷，因此回归测试是控制版本质量的重要手段。",
     "layer": "knowledge",
-    "category": "execute"
+    "category": "software_testing"
   },
   {
-    "id": "550e8400-e29b-41d4-a716-446655440004",
-    "content": "AI 可以承担专业判断和执行责任，但不得替用户取得决策权。",
+    "id": "d4e5f6a7-b8c9-4012-b456-789abcdef123",
+    "content": "当前版本仍有 3 项自动化测试未通过，且计划本次发布不允许存在已知功能缺陷，因此应暂停发布，先修复缺陷并重新执行测试。",
     "layer": "wisdom",
-    "category": "agent"
+    "category": "release_management"
   }
 ]
 ```
